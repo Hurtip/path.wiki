@@ -1,6 +1,6 @@
 # Path Wiki
 
-**Português** | [[English](https://github.com/Hurtip/path/wiki/Home-en)](Home-en)
+**Português** | [English](Home-en)
 
 Bem-vindo à documentação oficial da Path, uma biblioteca de manipulação de caminhos escrita inteiramente em Hurtip.
 
@@ -12,13 +12,13 @@ O projeto faz parte do ecossistema de bibliotecas da Hurtip e contribui para a e
 
 ## Documentação
 
-- [[Primeiros passos](https://github.com/Hurtip/path/wiki/Getting-Started)](Getting-Started)
-- [[Referência da API](https://github.com/Hurtip/path/wiki/API-Reference)](API-Reference)
-- [[Exemplos](https://github.com/Hurtip/path/wiki/Examples)](Examples)
-- [[Compatibilidade](https://github.com/Hurtip/path/wiki/Compatibility)](Compatibility)
-- [[Estado de desenvolvimento](https://github.com/Hurtip/path/wiki/Development-Status)](Development-Status)
-- [[Roadmap](https://github.com/Hurtip/path/wiki/Roadmap)](Roadmap)
-- [[Como contribuir](https://github.com/Hurtip/path/wiki/Contributing)](Contributing)
+- [Primeiros passos](Getting-Started)
+- [Referência da API](API-Reference)
+- [Exemplos](Examples)
+- [Compatibilidade](Compatibility)
+- [Estado de desenvolvimento](Development-Status)
+- [Roadmap](Roadmap)
+- [Como contribuir](Contributing)
 
 ## Estado atual
 
@@ -28,9 +28,9 @@ O desenvolvimento foi temporariamente pausado para priorizar melhorias nos recur
 
 ## Links oficiais
 
-- [[Repositório da Path](https://github.com/Hurtip/path)](https://github.com/Hurtip/path)
-- [[Linguagem Hurtip](https://github.com/Hurtip/Hurtip)](https://github.com/Hurtip/Hurtip)
-- [[Organização Hurtip](https://github.com/Hurtip)](https://github.com/Hurtip)
+- [Repositório da Path](https://github.com/Hurtip/path)
+- [Linguagem Hurtip](https://github.com/Hurtip/Hurtip)
+- [Organização Hurtip](https://github.com/Hurtip)
 
 ## Licença
 
