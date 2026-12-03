@@ -40,6 +40,10 @@ The roadmap may evolve as new requirements are identified within the Hurtip ecos
 - [x] Create the official Wiki.
 - [x] Document the implemented functions.
 - [x] Add usage examples.
+- [x] Integrate the Wiki into the README files.
+- [x] Validate internal links locally.
+- [x] Verify structural equivalence between languages.
+- [x] Validate all 26 documented examples on Linux.
 - [ ] Perform the final documentation review.
 
 ## Phase 4 — First experimental release

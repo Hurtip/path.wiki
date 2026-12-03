@@ -40,6 +40,10 @@ O roadmap poderá evoluir conforme novas necessidades sejam identificadas no eco
 - [x] Criar a Wiki oficial.
 - [x] Documentar as funções implementadas.
 - [x] Adicionar exemplos de utilização.
+- [x] Integrar a Wiki aos READMEs.
+- [x] Validar os links internos localmente.
+- [x] Verificar a equivalência estrutural entre os idiomas.
+- [x] Validar os 26 exemplos documentados em Linux.
 - [ ] Realizar a revisão final da documentação.
 
 ## Fase 4 — Primeira versão experimental
