@@ -247,10 +247,78 @@ Resultado:
 ```text
 true
 ```
-
 ### Comportamentos especiais
 
 | Caminho | Extensão esperada | Retorno |
 |---|---|---|
 | `"report.pdf"` | `"pdf"` | `true` |
 | `"report.pdf"` | `".pdf"` | `false` |
+| `"FOTO.PNG"` | `"png"` | `false` |
+| `"FOTO.PNG"` | `"PNG"` | `true` |
+| `"README"` | `""` | `false` |
+
+A comparação diferencia letras maiúsculas de minúsculas.
+
+## isAbsolute()
+
+
+Verifica se um caminho é absoluto segundo o formato POSIX adotado pela biblioteca.
+
+### Sintaxe
+
+```hurtip
+path.isAbsolute(value)
+```
+
+### Parâmetros
+
+- `value` — string contendo o caminho.
+
+### Retorno
+
+Booleano: `true` ou `false`.
+
+### Exemplo
+
+```hurtip
+view(path.isAbsolute("/home/user"))
+```
+
+Resultado:
+
+```text
+true
+```
+
+### Comportamentos especiais
+
+| Entrada | Retorno |
+|---|---|
+| `"/"` | `true` |
+| `"/home/user"` | `true` |
+| `"Documents/report.pdf"` | `false` |
+| `"../Downloads"` | `false` |
+| `"C:/Windows"` | `false` |
+| `""` | `false` |
+
+## normalize()
+
+**Estado: planejada — ainda não implementada.**
+
+A função será responsável pela normalização textual dos componentes de um caminho, incluindo separadores repetidos e componentes `.` e `..`.
+
+## Limitações gerais
+
+- A biblioteca utiliza caminhos no formato POSIX.
+- As operações são exclusivamente textuais.
+- A biblioteca não verifica a existência de arquivos ou diretórios.
+- Links simbólicos não são resolvidos.
+- Caminhos nativos do Windows não são interpretados como caminhos absolutos.
+- A normalização de caminhos ainda não está disponível.
+
+## Navegação
+
+- [Primeiros passos](Getting-Started)
+- [Exemplos](Examples)
+- [Compatibilidade](Compatibility)
+- [Estado de desenvolvimento](Development-Status)
